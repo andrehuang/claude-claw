@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "andrehuang-claude-claw",
+  "description": "OpenClaw-inspired enhancements for Claude Code: multi-agent safety, session continuity, task management, and memory architecture",
+  "owner": {
+    "name": "Andre Huang",
+    "email": "andre@example.com"
+  },
+  "plugins": [
+    {
+      "name": "claude-claw",
+      "description": "Better multi-agent coordination, session handoffs, personal task management, and three-tier memory architecture inspired by OpenClaw",
+      "source": "./",
+      "category": "productivity",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["productivity", "multi-agent", "task-management", "memory", "session-continuity", "openclaw"]
+    }
+  ]
+}

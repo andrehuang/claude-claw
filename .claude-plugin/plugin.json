@@ -1,0 +1,12 @@
+{
+  "name": "claude-claw",
+  "version": "1.0.0",
+  "description": "OpenClaw-inspired enhancements for Claude Code -- multi-agent safety, session continuity, task management, and three-tier memory architecture",
+  "author": {
+    "name": "Andre Huang",
+    "url": "https://github.com/andrehuang"
+  },
+  "repository": "https://github.com/andrehuang/claude-claw",
+  "license": "MIT",
+  "keywords": ["productivity", "multi-agent", "task-management", "memory", "session-continuity", "openclaw"]
+}
